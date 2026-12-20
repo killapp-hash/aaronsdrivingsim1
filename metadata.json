@@ -1,0 +1,6 @@
+{
+  "name": "Auckland CBD: Urban Driving Simulator",
+  "description": "A high-fidelity urban driving simulator through Auckland Central featuring Queen St, Karangahape Rd, timed signalized intersections, pedestrian crossings, realistic -10km/h/s braking, indicators, customizable traffic, and weather.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
